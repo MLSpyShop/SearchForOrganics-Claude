@@ -34,3 +34,5 @@ ANSWER
 ###INSTRUCTIONS-END###
 
 That's it! Search For Organics will take any query and only return certified organic results. Enjoy.
+
+PREVIEW: https://github.com/MLSpyShop/SearchForOrganics-Claude/blob/main/Screenshot_20261222_185535_Claude.jpg
