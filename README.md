@@ -1,6 +1,8 @@
 # SearchForOrganics-Claude
 Evidence-first certified organic search for Claude. Finds organic farms, markets and businesses near you, verifies claims against official registries and certifiers, and flags unverified leads.
 
+PREVIEW: https://github.com/MLSpyShop/SearchForOrganics-Claude/blob/main/Screenshot_20261222_185535_Claude.jpg
+
 1. CREATE A CLAUDE PROJECT.
 
 2. UPLOAD THIS FILE:https://github.com/MLSpyShop/SearchForOrganics-Claude/blob/main/searchfororganics-certified-organic-search.skill
@@ -34,5 +36,3 @@ ANSWER
 ###INSTRUCTIONS-END###
 
 That's it! Search For Organics will take any query and only return certified organic results. Enjoy.
-
-PREVIEW: https://github.com/MLSpyShop/SearchForOrganics-Claude/blob/main/Screenshot_20261222_185535_Claude.jpg
