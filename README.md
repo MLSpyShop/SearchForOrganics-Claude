@@ -26,12 +26,6 @@ It separates confirmed certification records from discovery leads, flags in-conv
 1. **Create a Claude Project** at [claude.ai](https://claude.ai).
 2. **Upload** [`searchfororganics-certified-organic-search.skill`](searchfororganics-certified-organic-search.skill) to the project.
 3. **Add the project instructions below** to the Project's instructions field.
-4. Start a search, for example:
-
-   ```text
-   Find certified organic CSA farms and farmers markets near Portland, Oregon.
-   Check official records and separate verified results from unverified leads.
-   ```
 
 ### Claude Project instructions
 
@@ -58,6 +52,13 @@ ANSWER
 - If nothing is verified, say so plainly and give the next step to confirm.
 - Reply in the user's language.
 ```
+
+4. Start a search, for example:
+
+   ```text
+   Find certified organic CSA farms and farmers markets near Portland, Oregon.
+   Check official records and separate verified results from unverified leads.
+   ```
 
 ## Example searches
 
