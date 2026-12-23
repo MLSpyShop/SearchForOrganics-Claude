@@ -52,7 +52,6 @@ ANSWER
 - If nothing is verified, say so plainly and give the next step to confirm.
 - Reply in the user's language.
 ```
-
 4. Start a search, for example:
 
    ```text
